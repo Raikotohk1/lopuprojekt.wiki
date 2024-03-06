@@ -31,4 +31,14 @@ edit- tantsijate juurde tulevad ristid, kui vaja kedagi eemaldada ja add nupp, k
 
 -asukoht -aeg -kava -märkused neid saab muuta
 
-kui kõik muudetud, siis all on "save" nupp ja salvestab muudatused.
+kui kõik muudetud, siis all on "salvesta" nupp ja salvestab muudatused.
+
+# kavad (admin)
+
+tulevad kastides kava nimed järjest vasakult paremale.
+kasti/nime peale vajutades tuleb selle kava tantsud järjest ülevalt alla.(tantsunimed)
+tantsu nime peale vajutades tuleb lahti pop-up selle tantsu kohta(kostüümid, kes tantsivad).
+tantsude nimekirja lõpus on "lisa" nupp, kuhu vajutades tuleb tühi tantsu pop-up leht, kuhu saab lisada tantsu nime ja kostüümid ja tantsijad.
+
+
+lehel all paremal on "muuda" nupp, millega saab lisada ja kustutada kavasid.
