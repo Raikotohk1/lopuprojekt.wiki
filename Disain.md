@@ -11,3 +11,5 @@ evendi(esinemise) lisamine- Näha ainult juhendajal.
 4.esinemiskava leht-kavad eraldi välja toodud, iga kava juures välja toodud selle kava kostüüm ja kava jaoks vaja minevad lavapropsid (toss, tünn jne).
 5.kostüümileht-kostüümid koos detailide ja piltidega ja info, mis kava...
 6.Esinemistasud tantsija kohta- Tantsija näeb ainult oma tasu. 
+
+# 
