@@ -1,6 +1,6 @@
 1.Milleks leht on?- Tantsijale lihtne näha esinemisi, kostüüme ja tasusid esinemise kohta.
 Raamatupidaja saab täiendada ja muuta esinemistasusid, väljaminekuid ja kulusid.
-Tantsujuhendaja saab lisada uusi esinemispakkumisi. Esinemispakkumised tulevad tantsijatele meilile.
+Tantsujuhendaja saab lisada uusi esinemispakkumisi. Esinemispakkumised tulevad tantsijatele meilile. Tantsujuhil, raamatupidajal ja tantsijatel on erinevad load lehe nägemiseks.
 
 
 
