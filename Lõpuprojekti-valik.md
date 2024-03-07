@@ -1,1 +1,0 @@
-Lõpuprojektiks võtsin minu tantsutrupi sisese hetkel kasutusel oleva lehe, kus on näha meie esinemised, kostüümid, tasud jne.. Võttes hetkel oleva lehe aluseks, teen ise meile paremini sobiva Laraveli raamistikul lehe.
