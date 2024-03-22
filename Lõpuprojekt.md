@@ -6,7 +6,11 @@
 * idee analüüs.
 * projektinädal, tiimiga kohtumine ja idee tutvustus.
 
+Projektinädalal määrati mulle kaks teise kursuse noormeest abiks. Jakob Vapper ja Kristo-Steven Altmäe. 
+Esimese asjana tutvustasin neile projekti, mis lõpptulem võiks olla ja siis tegime plaani, kui palju me võiks projektinädalaga valmis saada.
+
 * lehe flow joonestamine.
+
 Tiimi ja juhendaja abiga mõtlesime välja flow, mida hakkasime joonestama tahvlile. Iga lehe joonistasime eraldi välja ja mõtlesime välja selle täpse kasutuse. Lisaks oli vaja luua loogiline lehtede vaheline linkimine.
 
 
